@@ -4,16 +4,16 @@
 
 | Check | Passed? | What I read |
 |---|---|---|
-| Claude |  |  |
-| Working with my project's coordinator |  |  |
+| Claude | Yes | Read all |
+| Working with my project's coordinator | Yes |  |
 
-**Route I chose:** 
+**Route I chose:** Professional
 
 ## What Claude can do in this project (Part A)
 
 > In this project I can answer quick questions in this chat and start threads that read and edit files in your linked folder. I can't commit, tag or push, change AGENTS.md or the copperleaf files, or send, delete or share anything without asking you. I tell you what a thread will do before I start it.
 
-**Claim I checked against the project's settings:** 
+**Claim I checked against the project's settings:** I checked two claims: that Claude can't commit, tag or push, and that it can't change AGENTS.md or the copperleaf files. I read them in the project settings / instructions, which said "Never commit, tag or push. Never change AGENTS.md or anything in copperleaf".
 
 ## Reflection
 
