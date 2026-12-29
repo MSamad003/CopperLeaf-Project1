@@ -1,4 +1,4 @@
-# Copperleaf credit policy on one page
+# Copperleaf credit policy summary
 
 **Policy version:** 4.0 | **Effective from:** 1 March 2026 | **Owner:** Rosa, Finance Manager
 
